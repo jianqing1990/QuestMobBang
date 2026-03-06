@@ -1,0 +1,9 @@
+## Interface: 110200
+## Interface-Retail: 110200
+## Title: QuestMobBang
+## Notes: 在任务相关小怪名称板显示感叹号（API-only）
+## Author: LocalDev
+## Version: 0.1.0
+## SavedVariables: QuestMobBangDB
+
+QuestMobBang.lua
